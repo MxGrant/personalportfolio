@@ -146,6 +146,76 @@ export const projects = [
       accent: '#8fd6df',
       motif: 'grid'
     }
+  },
+  {
+    id: 'dreamhouse',
+    title: 'Dreamhouse',
+    category: 'Web App / Interior Design Tool',
+    description:
+      'A home design app to plan rooms to scale, furnish them and share the result.',
+    overview:
+      'A browser-based interior design tool. You can plan rooms to scale, furnish them from a 58-piece catalogue, check the room in 3D and share your design with the community.',
+    tech: ['Next.js', 'React', 'TypeScript', 'Three.js'],
+    features: [
+      'Rooms to scale',
+      '58-piece furniture catalogue',
+      'Drag and rotate with collision checks',
+      '3D preview',
+      'Autosave and named versions',
+      'AI design assistant',
+      'Moodboards',
+      'Community designs and sharing'
+    ],
+    problem: null,
+    role: null,
+    learned: null,
+    links: {
+      repo: 'https://github.com/MxGrant/DREAMHOUSE',
+      demo: 'https://dreamhouse-b0azgc.freebuff.page/'
+    },
+    poster: {
+      glyph: 'DH',
+      words: ['DREAM', 'HOUSE'],
+      c1: '#8a5a3c',
+      c2: '#1d120c',
+      accent: '#f2d3b3',
+      motif: 'grid'
+    }
+  },
+  {
+    id: 'the-last-witness',
+    title: 'The Last Witness',
+    category: 'Narrative Game / Interactive Mystery',
+    description:
+      'A six-chapter psychological murder mystery set at Blackwood Manor.',
+    overview:
+      'A psychological murder mystery told over six chapters. You play Mara Vale, a detective at Blackwood Manor, and question six suspects, gather evidence and make deductions that lead to one of four endings.',
+    tech: ['React', 'TypeScript', 'Vite', 'Web Audio API', 'SVG'],
+    features: [
+      'Six chapters',
+      'Six suspects',
+      'Interrogations',
+      'Evidence journal and board',
+      'Deductions',
+      'Four endings',
+      'Autosave and manual save',
+      'Settings for music, sound effects, text speed and reduced motion'
+    ],
+    problem: null,
+    role: null,
+    learned: null,
+    links: {
+      repo: 'https://github.com/MxGrant/TheLastWitness',
+      demo: 'https://thelastwitness-6jze76-preview.freebuff.page/'
+    },
+    poster: {
+      glyph: 'LW',
+      words: ['LAST', 'WITNESS'],
+      c1: '#5b1f24',
+      c2: '#120709',
+      accent: '#e6b98f',
+      motif: 'rune'
+    }
   }
 ];
 
