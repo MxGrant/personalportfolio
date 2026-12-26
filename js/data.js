@@ -166,9 +166,11 @@ export const projects = [
       'Moodboards',
       'Community designs and sharing'
     ],
-    problem: null,
-    role: null,
-    learned: null,
+    problem: 'I wanted to make interior design more accessible by creating a platform where users can design rooms, experiment with furniture and visualise their ideas in 3D.\n' +
+        '\n' +
+        'Dreamhouse combines creative freedom with practical tools, helping users plan and personalise their ideal living spaces.',
+    role: 'I developed the concept and planned the user experience, core features and functionality, focusing on making the platform intuitive, interactive and engaging.',
+    learned: 'The main challenge was balancing complex interactive features with a simple user experience. The project strengthened my understanding of user-centred design, interactive development and combining AI with practical software functionality.',
     links: {
       repo: 'https://github.com/MxGrant/DREAMHOUSE',
       demo: 'https://dreamhouse-b0azgc.freebuff.page/'
@@ -201,9 +203,9 @@ export const projects = [
       'Autosave and manual save',
       'Settings for music, sound effects, text speed and reduced motion'
     ],
-    problem: null,
-    role: null,
-    learned: null,
+    problem: 'I wanted to create a murder mystery game that was stimulating',
+    role: 'Sole developer and project lead, independently managing the project and taking responsibility for its planning and development.',
+    learned: 'The main challenge was balancing mystery and difficulty while keeping players engaged. I learned how storytelling, environment design and interactive mechanics work together to create an immersive gaming experience.',
     links: {
       repo: 'https://github.com/MxGrant/TheLastWitness',
       demo: 'https://thelastwitness-6jze76-preview.freebuff.page/'
